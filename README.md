@@ -1,2 +1,2 @@
 #My Spring Boot App
-ทดลองใช้ GitHub กับ DevSecOps Lab
+ทดสอบการรัน GitHub Actions
