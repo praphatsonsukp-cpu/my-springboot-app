@@ -1,0 +1,13 @@
+name: Build Test
+on: [push]
+jobs:
+ build:
+   runs-on: ubuntu-latest
+   steps:
+     - uses: actions/checkout@v3
+     - name: Setup Java
+       uses: actions/setup-java@v3
+       with:
+         java-version: '17'
+     - name: Build Spring Boot
+       run: echo "จำลองการ build Spring Boot สำเร็จ"
